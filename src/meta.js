@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Jomidar Bari say and look like
 const BIG = { G: 'GOLD', H: 'GHOST', L: 'LAMP', B: 'BOX' }, SUB = { G: 'মোহর', H: 'ভূত', L: 'লণ্ঠন', B: 'সিন্দুক' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'jomidar', motif: 'smoke', start: 'ভেতরে ঢোকো', line: 'রাতের জমিদার বাড়ি, দরজাটা নিজেই খুলল', vars: { hot: '#8fe08a', ink: '#04180a', r: '4px', skew: '0deg', track: '.02em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#a8ffb0', glow: [0.3, 0.8, 0.5], core: [0.8, 1, 0.8] },
   key: 'jomidar', tag: 'JOMIDAR', top: 'HAUNTED · GOLD', piece: 'মোহর',
   showcase: [['y', 'G'], ['p', 'H'], ['o', 'L'], ['r', 'B'], ['y', 'H'], ['g', 'G'], ['p', 'L'], ['b', 'B'], ['y', 'G'], ['x', 'back']],
   toss: [['y', 'G'], ['p', 'H'], ['o', 'L'], ['r', 'B'], ['g', 'G'], ['b', 'H'], ['y', 'L'], ['p', 'B']],
